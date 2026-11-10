@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 
 const MASTERCLASS_URL = "https://google.com/";
 
@@ -20,6 +19,8 @@ export default function NewMasterclassPage() {
             src={MASTERCLASS_URL}
             className="h-full w-full border-0"
             loading="lazy"
+            referrerPolicy="strict-origin-when-cross-origin"
+            sandbox="allow-scripts allow-same-origin allow-forms allow-popups"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowFullScreen
           />
